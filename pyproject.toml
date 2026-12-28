@@ -1,0 +1,14 @@
+[project]
+name = "wxtwin"
+version = "0.1.0"
+description = "微信 /ai 助手: 插件化的交互协议 + 执行器"
+requires-python = ">=3.9"
+
+[project.scripts]
+wxtwin = "wxtwin.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["wxtwin*"]
+
+[tool.setuptools.package-data]
+"*" = ["*.md"]
